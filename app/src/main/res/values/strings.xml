@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Maze</string>
+    <string name="title_play">Maze — Room</string>
+    <string name="title_done">Result</string>
+
+    <string name="home_title">Maze Game</string>
+    <string name="home_how">Reach the exit room (value 0).\n\nGreen arrows are open doors, grey arrows are walls.\nRemember: doors are one-way!</string>
+    <string name="play">Play</string>
+
+    <string name="coords">Room (row %1$d, col %2$d)</string>
+    <string name="value">cell value: %1$d</string>
+    <string name="steps">Steps: %1$d</string>
+    <string name="go_left">◀ Left</string>
+    <string name="go_right">Right ▶</string>
+    <string name="go_up">▲ Up</string>
+    <string name="go_down">▼ Down</string>
+    <string name="map_caption">Map</string>
+
+    <string name="done_title">You win!</string>
+    <string name="done_sub">You reached the exit room (value 0).</string>
+    <string name="done_steps">Solved in %1$d steps.</string>
+    <string name="again">Play again</string>
+    <string name="menu">Main menu</string>
+</resources>

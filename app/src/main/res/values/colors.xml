@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="violet">#6A1B9A</color>
+    <color name="violet_dark">#4A148C</color>
+    <color name="violet_light">#8E24AA</color>
+    <color name="canvas">#F3E9F7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#241026</color>
+    <color name="open">#43A047</color>
+    <color name="shut">#9E9E9E</color>
+    <color name="ic_launcher_background">#4A148C</color>
+</resources>
